@@ -1,0 +1,58 @@
+[
+  {
+    "Key": "MiniMap",
+    "DisplayName": "Mini Map",
+    "Category": "Editor",
+    "ToolTip": "Enables a mini map in the editor.",
+    "Value": false
+  },
+  {
+    "Key": "SmoothCursor",
+    "DisplayName": "Smooth Cursor",
+    "Category": "Editor",
+    "ToolTip": "Enables smooth cursor movement.",
+    "Value": true
+  },
+  {
+    "Key": "SmoothScrolling",
+    "DisplayName": "Smooth Scrolling",
+    "Category": "Editor",
+    "ToolTip": "Enables smooth scrolling in the editor.",
+    "Value": true
+  },
+  {
+    "Key": "EditorFolding",
+    "DisplayName": "Editor Folding",
+    "Category": "Editor",
+    "ToolTip": "Enables folding in the editor.",
+    "Value": true
+  },
+  {
+    "Key": "FontLigatures",
+    "DisplayName": "Font Ligatures",
+    "Category": "Editor",
+    "ToolTip": "Enables whether font ligatures will be rendered.",
+    "Value": false
+  },
+  {
+    "Key": "Wordwrap",
+    "DisplayName": "Word Wrap",
+    "Category": "Editor",
+    "ToolTip": "Wraps off-screen lines when enabled.",
+    "Value": false
+  },
+  {
+    "Key": "AlwaysOnTop",
+    "DisplayName": "Always on Top",
+    "Category": "Settings",
+    "ToolTip": "Keeps the app on top.",
+    "Value": true
+  },
+  {
+    "Key": "AutoAttach",
+    "DisplayName": "Auto Attach",
+    "Category": "Settings",
+    "ToolTip": "Automatically attach to instances.",
+    "Value": false
+  }
+]

@@ -1,0 +1,2 @@
+Completely simple just load into any browser go to extension click enable developer mode then load unpacked double click the roblox-ext folder then press on extension and select folder then just load into desync playground to see if its working if it doesn't then message me for any bugs my discord is isoking6546 but yeah its completely written in java no exe files involved at all so its safe and undetectable 
+ 
